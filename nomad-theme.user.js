@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         Nomad Dark Theme
 // @namespace    nikita.tools
-// @version      1.4
+// @version      1.5
+// @author       Niki-q
 // @description  Deep dark theme for HashiCorp Nomad UI (v1.8.x), matches Nomad Swagger Launcher
 // @match        *://*/*
 // @run-at       document-start
