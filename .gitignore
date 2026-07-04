@@ -1,0 +1,2 @@
+# local-only script (infra-specific), not part of the public theme repo
+nomad-swagger.user.js
